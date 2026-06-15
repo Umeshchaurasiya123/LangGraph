@@ -1,0 +1,24 @@
+{
+  "name": "langgraph",
+  "version": "1.0.0",
+  "description": "This is simple project to start work with langgraph  ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "Langgraph",
+    "js",
+    "implementation"
+  ],
+  "type": "module",
+  "author": "Umesh",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.1.48",
+    "@langchain/langgraph": "^1.3.3",
+    "@langchain/openai": "^1.4.7",
+    "dotenv": "^17.4.2",
+    "openai": "^6.41.0"
+  }
+}
